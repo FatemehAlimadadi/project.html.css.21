@@ -1,0 +1,15 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: iran;
+  src: url(./font/IRANSansWeb-Light.eot);
+  src: url(./font/IRANSansWeb-Light.ttf);
+  src: url(./font/IRANSansWeb-Light.woff);
+  src: url(./font/IRANSansWeb-Light.woff2);
+}
+body{
+  background-color: lightsteelblue;
+}
